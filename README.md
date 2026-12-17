@@ -2,7 +2,7 @@
 
 Find a key on your current Dygma keyboard layer without dedicating a physical key to the overlay. Open Raycast and run **Show Layer Lens Temporarily**. Press Return for a 10-second preview, or press Tab and enter a duration in seconds. You can switch layers while the overlay is open.
 
-![Layer Lens status, auto-show settings, and preview presets in Raycast](metadata/dygma-layer-lens-1.png)
+![All seven Dygma Layer Lens commands in Raycast](metadata/dygma-layer-lens-1.png)
 
 ## Setup
 
